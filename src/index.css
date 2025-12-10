@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Menbere:wght@100..700&family=Noto+Serif+Ethiopic:wght@100..900&family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+:root{
+    font-family: "Outfit", sans-serif;
+    color-scheme: dark;
+}
